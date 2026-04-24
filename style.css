@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fffaf7;
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    background: url('img1.jpeg') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.overlay {
+    color: white;
+    text-align: center;
+}
+
+
+.overlay h1 {
+    font-size: 2.5rem;
+    font-family: 'Courier New', Courier, monospace;
+    color: #fffaf795;
+    font-weight: bolder;
+
+}
+
+.overlay p {
+    font-size: 1.2rem;
+    font-family: cursive;
+    color: #f0bc0ebc;
+    font-weight: bold;
+
+}
+
+/* CARD */
+.card {
+    margin: 40px auto;
+    width: 95%;
+    max-width: 900px;
+    opacity: 0;
+    transition: 1s;
+}
+
+.card-container {
+    display: flex;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.cardimg {
+    width: 50%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.card-content {
+    width: 50%;
+    padding: 20px;
+    text-align: center;
+    color: #4c085fb0;
+}
+
+/* TEXT */
+.title {
+    font-size: 28px;
+    color: #bd8408a8;
+}
+
+.label {
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.value {
+    color: #6905828f;
+    font-weight: bold;
+}
+
+/* VENUE */
+.venue-box {
+    display: inline-block;
+    border: 2px solid #05080038;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.908);
+    padding: 8px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #4c085fb0;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* COUNTDOWN */
+.countdown {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin: 15px 0;
+}
+
+.time-box {
+    background: #1dc998d5;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    min-width: 60px;
+    text-align: center;
+}
+
+/* ANIMATION */
+.left {
+    transform: translateX(-100px);
+}
+
+.right {
+    transform: translateX(100px);
+}
+
+.show {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+/* FOOTER */
+.footer {
+    background: linear-gradient(135deg, #75ff81, #ff7eb3);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer h2 {
+    color: #7c4e1595;
+}
+
+.highlight {
+    font-size: 20px;
+    font-weight: bold;
+    color: rgba(82, 59, 215, 0.477);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+    .card-container {
+        flex-direction: column;
+    }
+
+    .cardimg {
+        width: 100%;
+        height: 250px;
+    }
+
+    .card-content {
+        width: 100%;
+    }
+
+    .overlay h1 {
+        font-size: 1.8rem;
+    }
+
+    .overlay p {
+        font-size: 1rem;
+    }
+}
